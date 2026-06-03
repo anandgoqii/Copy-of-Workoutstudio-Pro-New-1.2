@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Workoutstudio Pro-New 1.2",
+  "description": "Elite performance dashboard with pro-grade workout tracking and immersive movement visualization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
