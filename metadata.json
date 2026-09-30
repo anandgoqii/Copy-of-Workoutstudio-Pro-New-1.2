@@ -1,8 +1,11 @@
 {
-  "name": "Copy of Workoutstudio Pro-New 1.2",
+  "name": "Workoutstudio Pro-New 1.2",
   "description": "Elite performance dashboard with pro-grade workout tracking and immersive movement visualization.",
   "requestFramePermissions": [
     "camera",
     "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
   ]
 }
